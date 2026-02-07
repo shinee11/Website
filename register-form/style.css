@@ -1,0 +1,66 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f2f4f7;
+}
+
+.container {
+    width: 360px;
+    margin: 80px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+label {
+    margin-top: 12px;
+    display: block;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+small {
+    font-size: 12px;
+    color: #777;
+}
+
+button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px;
+    background: #1f4fd8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #173fb0;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+#downloadExcel {
+    margin-top: 10px;
+    background: #2ecc71;
+}
+
+#downloadExcel:hover {
+    background: #27ae60;
+}

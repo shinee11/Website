@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>Бүртгэл</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Хэрэглэгчийн бүртгэл</h2>
+
+    <form id="registerForm">
+        <label>Овог</label>
+        <input type="text" id="lastname" required>
+
+        <label>Нэр</label>
+        <input type="text" id="firstname" required>
+
+        <label>Утасны дугаар</label>
+        <input type="tel" id="phone" placeholder="99112233" required>
+
+        <label>Имэйл</label>
+        <input type="email" id="email" placeholder="example@company.com" required>
+        <small>Жишээ: example@company.com</small>
+
+        <button type="submit">Бүртгэх</button>
+    </form>
+
+    <button id="downloadExcel" type="button">Excel файл татах</button>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
